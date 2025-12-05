@@ -26,9 +26,9 @@ const qty = useSelector((state) => state.counter.items);
     <>
       <Header qty={qty} />
       <div>
-        <div className="flex p-5 ">
+        <div className="flex p-5  overflow-x-auto gap-6 px-4 border-b py-3 bg-white sticky top-14 z-2">
           {categories.map((cat, index) => (
-            <button key={index} onClick={() => setActiveTab(index)} className={`pb-2 text-sm font-medium p-3 ${activeTab === index ? "border-b-2 border-red-600 text-red-600" : "text-gray-600 " }`} >{cat.menu_category} </button>
+            <button key={index} onClick={() => setActiveTab(index)} className={`pb-2 text-sm font-medium p-3  ${activeTab === index ? "border-b-2 border-red-600 text-red-600" : "text-gray-600 " }`} >{cat.menu_category} </button>
           ))}
         </div>
         {dishes.map((item) => (
